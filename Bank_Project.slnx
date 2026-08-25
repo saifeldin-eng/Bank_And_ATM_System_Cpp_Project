@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ATM_System/ATM_System.vcxproj" Id="9471a2cb-0bc7-4ca8-98ed-881431a51bb1" />
+  <Project Path="Bank_System/Bank_System.vcxproj" Id="4072501e-9d85-4e92-ba34-939ba8d07457" />
+  <Project Path="Common_Library/Common_Library.vcxitems" Id="ce87984a-cef9-4f10-88a9-e45af7dbb206" />
+</Solution>
