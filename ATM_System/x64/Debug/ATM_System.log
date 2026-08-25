@@ -1,9 +1,0 @@
-﻿  ATM_System.cpp
-C:\Users\Saif El-Din\Desktop\Bank_Project\Bank_System\Important_Functions.h(125,24): warning C4267: '=': conversion from 'size_t' to 'short', possible loss of data
-  (compiling source file '../Bank_System/ATM_System.cpp')
-  
-C:\Users\Saif El-Din\Desktop\Bank_Project\Bank_System\ATM_System.cpp(217,44): warning C4244: '=': conversion from 'float' to 'short', possible loss of data
-C:\Users\Saif El-Din\Desktop\Bank_Project\Bank_System\ATM_System.cpp(262,54): warning C4244: '=': conversion from 'float' to 'short', possible loss of data
-C:\Users\Saif El-Din\Desktop\Bank_Project\Bank_System\ATM_System.cpp(301,51): warning C4244: '=': conversion from 'float' to 'short', possible loss of data
-C:\Users\Saif El-Din\Desktop\Bank_Project\Bank_System\ATM_System.cpp(317,1): warning C4715: 'ATM_Diposit': not all control paths return a value
-  ATM_System.vcxproj -> C:\Users\Saif El-Din\Desktop\Bank_Project\x64\Debug\ATM_System.exe
