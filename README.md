@@ -23,9 +23,9 @@ A comprehensive, console-based banking and ATM management system developed in **
 ## 🛠️ Built With
 
 * **Language:** C++ (C++11 or higher)
-* **Paradigm:** Object-Oriented Programming (OOP) / Modular Programming
+* **Paradigm:** Procedural Programming / Modular Programming
 * **Storage:** File Handling (Text files / File streams)
-
+  
 ---
 
 ## 🚀 How to Run
@@ -36,48 +36,13 @@ Make sure you have a C++ compiler installed (e.g., `g++` via MinGW or GCC).
 ### 1. Clone the repository
 ```bash
 git clone https://github.com/saifeldin-eng/Bank_And_ATM_System_Cpp_Project.git
-cd Bank_And_ATM_System_Cpp_Project
 
 ```
 
-### 2. Compile the files
+### 2. Open Bank_And_ATM_System_Cpp_Project Folder on any compiler.
 
-To compile the Bank System:
-
-```bash
-g++ -o BankSystem Bank_System/Bank_System.cpp
-
-```
-
-To compile the ATM System:
-
-```bash
-g++ -o ATMSystem Bank_System/ATM_System.cpp
-
-```
-
-### 3. Run the executable
-
-* **On Windows:**
-
-```cmd
-BankSystem.exe
-# or
-ATMSystem.exe
-
-```
-
-* **On Linux / macOS:**
-
-```bash
-./BankSystem
-# or
-./ATMSystem
-
-```
-
----
+## You can see Clients and users data in Bank_And_ATM_System_Cpp_Project\Bank_Data in File Explorer.
 
 ## 📄 License
 
-This project is licensed under the MIT License - see the [LICENSE](https://www.google.com/search?q=LICENSE) file for details.
+This project is licensed under the MIT License.
