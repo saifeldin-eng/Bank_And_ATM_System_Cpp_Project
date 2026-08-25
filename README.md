@@ -41,7 +41,7 @@ git clone https://github.com/saifeldin-eng/Bank_And_ATM_System_Cpp_Project.git
 
 ### 2. Open Bank_And_ATM_System_Cpp_Project Folder on any compiler.
 
-## You can see Clients and users data in Bank_And_ATM_System_Cpp_Project\Bank_Data in File Explorer.
+ You can see Clients and users data in Bank_And_ATM_System_Cpp_Project\Bank_Data in File Explorer.
 
 ## 📄 License
 
